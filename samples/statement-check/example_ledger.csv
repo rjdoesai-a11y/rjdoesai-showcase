@@ -1,0 +1,5 @@
+supplier,invoice_no,amount
+Example Supplies Pty Ltd,INV-1001,250.00
+Example Supplies Pty Ltd,INV-1002,1200.00
+Example Supplies Pty Ltd,INV-1004,430.00
+Example Supplies Pty Ltd,INV-9999,75.00

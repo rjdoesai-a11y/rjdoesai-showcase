@@ -1,0 +1,9 @@
+{
+  "_note": "Example criteria for an invented fencing contractor. Change these and the screen changes.",
+  "want_words": ["colorbond", "chainmesh", "garrison", "aluminium slat", "fence", "fencing"],
+  "reject_words": ["timber", "handrail only"],
+  "red_flag_words": ["mandatory site meeting", "prequalification", "liquidated damages"],
+  "home_locations": ["metro"],
+  "closing_soon_days": 7,
+  "min_days_to_price": 7
+}
